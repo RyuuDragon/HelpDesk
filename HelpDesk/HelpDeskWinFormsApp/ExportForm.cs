@@ -61,7 +61,7 @@ namespace HelpDeskWinFormsApp
             var allTrubleTickets = provider.GetAllTrubleTickets();
             var trubleTickets = new List<TrubleTicket>();
 
-            foreach ( var tt in allTrubleTickets)
+            foreach (var tt in allTrubleTickets)
             {
                 if (tt.Created >= startDateTimePicker.Value && tt.Created <= endDateTimePicker.Value)
                 {
@@ -78,7 +78,7 @@ namespace HelpDeskWinFormsApp
                 {
                     var tempTrubleTickets = new List<TrubleTicket>();
 
-                    foreach( var tt in trubleTickets)
+                    foreach (var tt in trubleTickets)
                     {
                         if (tt.Status == statusFilterComboBox.Text)
                         {

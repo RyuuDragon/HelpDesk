@@ -1,13 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Drawing;
-using System.Linq;
-using System.Net.NetworkInformation;
-using System.Windows.Forms;
-using HelpDesk.Common;
+﻿using HelpDesk.Common;
 using HelpDesk.Common.Application;
 using HelpDesk.Common.Models;
 using HelpDesk.Common.System;
+using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Linq;
+using System.Windows.Forms;
 
 namespace HelpDeskWinFormsApp
 {
