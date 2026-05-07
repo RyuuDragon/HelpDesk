@@ -122,10 +122,10 @@
             // 
             statusStrip.ImageScalingSize = new System.Drawing.Size(24, 24);
             statusStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { userNameToolStripStatusLabel, loginToolStripStatusLabel });
-            statusStrip.Location = new System.Drawing.Point(0, 1071);
+            statusStrip.Location = new System.Drawing.Point(0, 1065);
             statusStrip.Name = "statusStrip";
             statusStrip.Padding = new System.Windows.Forms.Padding(1, 0, 20, 0);
-            statusStrip.Size = new System.Drawing.Size(1403, 22);
+            statusStrip.Size = new System.Drawing.Size(1403, 28);
             statusStrip.TabIndex = 1;
             statusStrip.Text = "statusStrip1";
             // 
@@ -135,7 +135,7 @@
             userNameToolStripStatusLabel.BorderSides = System.Windows.Forms.ToolStripStatusLabelBorderSides.Left | System.Windows.Forms.ToolStripStatusLabelBorderSides.Top | System.Windows.Forms.ToolStripStatusLabelBorderSides.Right | System.Windows.Forms.ToolStripStatusLabelBorderSides.Bottom;
             userNameToolStripStatusLabel.BorderStyle = System.Windows.Forms.Border3DStyle.SunkenInner;
             userNameToolStripStatusLabel.Name = "userNameToolStripStatusLabel";
-            userNameToolStripStatusLabel.Size = new System.Drawing.Size(150, 15);
+            userNameToolStripStatusLabel.Size = new System.Drawing.Size(150, 21);
             userNameToolStripStatusLabel.Text = "Имя:";
             userNameToolStripStatusLabel.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
@@ -145,7 +145,7 @@
             loginToolStripStatusLabel.BorderSides = System.Windows.Forms.ToolStripStatusLabelBorderSides.Left | System.Windows.Forms.ToolStripStatusLabelBorderSides.Top | System.Windows.Forms.ToolStripStatusLabelBorderSides.Right | System.Windows.Forms.ToolStripStatusLabelBorderSides.Bottom;
             loginToolStripStatusLabel.BorderStyle = System.Windows.Forms.Border3DStyle.SunkenInner;
             loginToolStripStatusLabel.Name = "loginToolStripStatusLabel";
-            loginToolStripStatusLabel.Size = new System.Drawing.Size(150, 15);
+            loginToolStripStatusLabel.Size = new System.Drawing.Size(150, 21);
             loginToolStripStatusLabel.Text = "Логин:";
             loginToolStripStatusLabel.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
@@ -172,8 +172,8 @@
             // 
             splitContainer.Panel2.Controls.Add(listTTDataGridView);
             splitContainer.Panel2.Resize += SplitContainer_Panel2_Resize;
-            splitContainer.Size = new System.Drawing.Size(1403, 1036);
-            splitContainer.SplitterDistance = 168;
+            splitContainer.Size = new System.Drawing.Size(1403, 1030);
+            splitContainer.SplitterDistance = 240;
             splitContainer.SplitterWidth = 6;
             splitContainer.TabIndex = 2;
             // 
