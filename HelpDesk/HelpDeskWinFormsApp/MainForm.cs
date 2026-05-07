@@ -254,10 +254,10 @@ namespace HelpDeskWinFormsApp
 
         private void AddUserTreeNode()
         {
-            TreeNode treeNode1 = new TreeNode("Все пользователи");
-            TreeNode treeNode2 = new TreeNode("Клиенты");
-            TreeNode treeNode3 = new TreeNode("Сотрудники");
-            TreeNode treeNode4 = new TreeNode("Пользователи", new TreeNode[] { treeNode1, treeNode2, treeNode3 });
+            var treeNode1 = new TreeNode("Все пользователи");
+            var treeNode2 = new TreeNode("Клиенты");
+            var treeNode3 = new TreeNode("Сотрудники");
+            var treeNode4 = new TreeNode("Пользователи", new TreeNode[] { treeNode1, treeNode2, treeNode3 });
 
             treeNode1.Name = "allUsersNode";
             treeNode2.Name = "clientsNode";

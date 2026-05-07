@@ -7,7 +7,7 @@ namespace HelpDeskWinFormsApp
 {
     public partial class AuthorizationFrom : Form
     {
-        public bool RegistrationChoice = false;
+        public bool RegistrationChoice { get; private set; } = false;
         private readonly IProvider provider;
 
         public AuthorizationFrom(IProvider provider)
